@@ -58,20 +58,6 @@ URL:https://forum.nexon.com/bluearchive/board_view?board=1076&thread=354243
  4
 END:VEVENT
 BEGIN:VEVENT
-UID:wuwa-3.7-update@gacha-calander-data
-DTSTAMP:20261017T082232Z
-DTSTART;VALUE=DATE:20260930
-DTEND;VALUE=DATE:20261001
-SUMMARY:[명조] 3.7 버전 업데이트
-DESCRIPTION:게임: 명조\n종류: 버전 업데이트\n시작: 2026-09-30
-  05:00\n상태: 공식 공지 확인\n출처: https://game.naver.com/loung
- e/WutheringWaves/board/detail/8263816\n(한국 시간 기준)
-CATEGORIES:명조,업데이트
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://game.naver.com/lounge/WutheringWaves/board/detail/8263816
-END:VEVENT
-BEGIN:VEVENT
 UID:zzz-3.2-p2@gacha-calander-data
 DTSTAMP:20261017T195611Z
 DTSTART;VALUE=DATE:20260930

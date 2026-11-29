@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T23:51:31+09:00",
+  "updatedAt": "2026-11-29T13:54:35+09:00",
   "games": [
     {
       "id": "genshin",
@@ -124,25 +124,6 @@
       "sourceUrl": "https://forum.nexon.com/bluearchive/board_view?board=1076&thread=3542434#v=edf23585",
       "evidence": "9월 29일 점검 후 수영복 나구사 등 픽업",
       "updatedAt": "2026-10-17T17:23:28+09:00",
-      "verified": true
-    },
-    {
-      "id": "wuwa-3.7-update",
-      "gameId": "wuwa",
-      "type": "VERSION_UPDATE",
-      "version": "3.7",
-      "phase": null,
-      "title": "3.7 버전 업데이트",
-      "characters": [],
-      "startAt": "2026-09-30T05:00:00+09:00",
-      "timeKnown": true,
-      "endAt": "2026-09-30T12:00:00+09:00",
-      "endConfirmed": true,
-      "status": "OFFICIAL",
-      "note": null,
-      "sourceUrl": "https://game.naver.com/lounge/WutheringWaves/board/detail/8263816#v=7c379f8b",
-      "evidence": "3.7 버전 업데이트 점검 안내",
-      "updatedAt": "2026-10-17T17:22:32+09:00",
       "verified": true
     },
     {
