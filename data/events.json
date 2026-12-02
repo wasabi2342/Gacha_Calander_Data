@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T17:22:17+09:00",
+  "updatedAt": "2026-12-02T18:54:20+09:00",
   "games": [
     {
       "id": "genshin",
@@ -1013,6 +1013,25 @@
       "sourceUrl": "https://endfield.gryphline.com/ko-kr/news?cid=0770#v=40c9f00f",
       "evidence": "신규 버전 업데이트 점검",
       "updatedAt": "2026-11-25T10:47:54+09:00",
+      "verified": true
+    },
+    {
+      "id": "zzz-3.4-update",
+      "gameId": "zzz",
+      "type": "VERSION_UPDATE",
+      "version": "3.4",
+      "phase": null,
+      "title": "3.4 버전 업데이트",
+      "characters": [],
+      "startAt": "2026-12-02T07:00:00+09:00",
+      "timeKnown": true,
+      "endAt": "2027-01-13T07:00:00+09:00",
+      "endConfirmed": true,
+      "status": "OFFICIAL",
+      "note": null,
+      "sourceUrl": "https://zenless.hoyoverse.com/ko-kr/news?ann=1373#v=9898f55e",
+      "evidence": "3.4 버전 「긴 나날의 끝자락」 업데이트",
+      "updatedAt": "2026-12-02T18:54:14+09:00",
       "verified": true
     },
     {
