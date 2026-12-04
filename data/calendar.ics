@@ -514,15 +514,17 @@ URL:https://zenless.hoyoverse.com/ko-kr/news?ann=1373
 END:VEVENT
 BEGIN:VEVENT
 UID:hsr-4.7-p0@gacha-calander-data
-DTSTAMP:20261201T082157Z
+DTSTAMP:20261204T092630Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261223
 SUMMARY:[스타레일] 4.7 아케론\, 단항•음월\, 경원 복각 - 
- 아케론(복각)\, 단항•음월(복각)\, 경원(복각)
-DESCRIPTION:게임: 스타레일\n종류: 픽업\n시작: 2026-12-02 13:00\
- n종료: 2026-12-22 16:00\n캐릭터: 아케론(복각)\, 단항•음월(
- 복각)\, 경원(복각)\n상태: 공식 공지 확인\n출처: https://hs
- r.hoyoverse.com/ko-kr/news?ann=1406\n(한국 시간 기준)
+ 아케론(복각)\, 단항•음월(복각)\, 경원(복각)\, 아스타(
+ 복각)\, 링스(복각)\, 어공(복각)
+DESCRIPTION:게임: 스타레일\n종류: 픽업\n시작: 2026-12-02 12:00\
+ n종료: 2026-12-22 15:00\n캐릭터: 아케론(복각)\, 단항•음월(
+ 복각)\, 경원(복각)\, 아스타(복각)\, 링스(복각)\, 어공(복
+ 각)\n상태: 공식 공지 확인\n출처: https://hsr.hoyoverse.com/ko-k
+ r/news?ann=1406\n(한국 시간 기준)
 CATEGORIES:스타레일,픽업
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
