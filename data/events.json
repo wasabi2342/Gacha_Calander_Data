@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T18:26:50+09:00",
+  "updatedAt": "2026-12-05T05:10:55+09:00",
   "games": [
     {
       "id": "genshin",
@@ -1013,6 +1013,41 @@
       "sourceUrl": "https://endfield.gryphline.com/ko-kr/news?cid=0770#v=40c9f00f",
       "evidence": "신규 버전 업데이트 점검",
       "updatedAt": "2026-11-25T10:47:54+09:00",
+      "verified": true
+    },
+    {
+      "id": "zzz-3.4-p0",
+      "gameId": "zzz",
+      "type": "BANNER",
+      "version": "3.4",
+      "phase": null,
+      "title": "3.4 버전 신규 에이전트 픽업",
+      "characters": [
+        {
+          "name": "태양을 가져온 자",
+          "rarity": 5,
+          "isNew": true
+        },
+        {
+          "name": "로빈",
+          "rarity": 5,
+          "isNew": true
+        },
+        {
+          "name": "카프카",
+          "rarity": 5,
+          "isNew": true
+        }
+      ],
+      "startAt": "2026-12-02T00:00:00+09:00",
+      "timeKnown": false,
+      "endAt": "2027-01-13T07:00:00+09:00",
+      "endConfirmed": true,
+      "status": "OFFICIAL",
+      "note": null,
+      "sourceUrl": "https://zenless.hoyoverse.com/ko-kr/news?ann=1373#v=b68b29d1",
+      "evidence": "3.4 버전 채널 변조 신규 캐릭터 추가",
+      "updatedAt": "2026-12-05T05:10:48+09:00",
       "verified": true
     },
     {

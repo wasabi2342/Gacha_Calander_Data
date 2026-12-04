@@ -84,6 +84,22 @@ STATUS:CONFIRMED
 URL:https://zenless.hoyoverse.com/ko-kr/news?ann=260
 END:VEVENT
 BEGIN:VEVENT
+UID:zzz-3.4-p0@gacha-calander-data
+DTSTAMP:20261204T201048Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20270114
+SUMMARY:[젠존제] 3.4 버전 신규 에이전트 픽업 - 태양을 가
+ 져온 자\, 로빈\, 카프카
+DESCRIPTION:게임: 젠존제\n종류: 픽업\n시작: 2026-12-02 (시각 
+ 미정)\n종료: 2027-01-13 07:00\n캐릭터: 태양을 가져온 자\, 
+ 로빈\, 카프카\n상태: 공식 공지 확인\n출처: https://zenless.
+ hoyoverse.com/ko-kr/news?ann=1373\n(한국 시간 기준)
+CATEGORIES:젠존제,픽업
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://zenless.hoyoverse.com/ko-kr/news?ann=1373
+END:VEVENT
+BEGIN:VEVENT
 UID:zzz-3.4-update@gacha-calander-data
 DTSTAMP:20261202T095414Z
 DTSTART;VALUE=DATE:20261202
