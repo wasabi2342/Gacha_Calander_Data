@@ -39,25 +39,6 @@ STATUS:CONFIRMED
 URL:https://hsr.hoyoverse.com/ko-kr/news?ann=1437
 END:VEVENT
 BEGIN:VEVENT
-UID:bluearchive-2026-09-29-p0@gacha-calander-data
-DTSTAMP:20261017T082328Z
-DTSTART;VALUE=DATE:20260929
-DTEND;VALUE=DATE:20261007
-SUMMARY:[블루 아카이브] 수영복 나구사\, 키쿄\, 렌게\, 유
- 카리 픽업 모집 - 나구사\, 키쿄(복각)\, 렌게(복각)\, 유
- 카리(복각)
-DESCRIPTION:게임: 블루 아카이브\n종류: 픽업\n시작: 2026-09-29
-  14:00\n종료: 2026-10-06 10:59\n캐릭터: 나구사\, 키쿄(복각)\, 
- 렌게(복각)\, 유카리(복각)\n상태: 공식 공지 확인\n출처: 
- https://forum.nexon.com/bluearchive/board_view?board=1076&thread=3542434\n
- (한국 시간 기준)
-CATEGORIES:블루 아카이브,픽업
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://forum.nexon.com/bluearchive/board_view?board=1076&thread=354243
- 4
-END:VEVENT
-BEGIN:VEVENT
 UID:zzz-3.2-p2@gacha-calander-data
 DTSTAMP:20261017T195611Z
 DTSTART;VALUE=DATE:20260930

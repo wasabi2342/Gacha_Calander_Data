@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T05:10:55+09:00",
+  "updatedAt": "2026-12-05T14:30:46+09:00",
   "games": [
     {
       "id": "genshin",
@@ -84,46 +84,6 @@
       "sourceUrl": "https://hsr.hoyoverse.com/ko-kr/news?ann=1437#v=3ccfa767",
       "evidence": "4.6 버전 업데이트 후 ~ 2026/11/11 06:00:00",
       "updatedAt": "2026-10-19T00:10:49+09:00",
-      "verified": true
-    },
-    {
-      "id": "bluearchive-2026-09-29-p0",
-      "gameId": "bluearchive",
-      "type": "BANNER",
-      "version": "2026-09-29",
-      "phase": null,
-      "title": "수영복 나구사, 키쿄, 렌게, 유카리 픽업 모집",
-      "characters": [
-        {
-          "name": "나구사",
-          "rarity": 3,
-          "isNew": true
-        },
-        {
-          "name": "키쿄",
-          "rarity": 3,
-          "isNew": false
-        },
-        {
-          "name": "렌게",
-          "rarity": 2,
-          "isNew": false
-        },
-        {
-          "name": "유카리",
-          "rarity": 3,
-          "isNew": false
-        }
-      ],
-      "startAt": "2026-09-29T14:00:00+09:00",
-      "timeKnown": true,
-      "endAt": "2026-10-06T10:59:00+09:00",
-      "endConfirmed": true,
-      "status": "OFFICIAL",
-      "note": null,
-      "sourceUrl": "https://forum.nexon.com/bluearchive/board_view?board=1076&thread=3542434#v=edf23585",
-      "evidence": "9월 29일 점검 후 수영복 나구사 등 픽업",
-      "updatedAt": "2026-10-17T17:23:28+09:00",
       "verified": true
     },
     {
