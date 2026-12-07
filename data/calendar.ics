@@ -528,6 +528,23 @@ STATUS:CONFIRMED
 URL:https://hsr.hoyoverse.com/ko-kr/news?ann=1406
 END:VEVENT
 BEGIN:VEVENT
+UID:bluearchive-2026-12-08-p0@gacha-calander-data
+DTSTAMP:20261207T180236Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261223
+SUMMARY:[블루 아카이브] 코코로\, 코토네 픽업 모집 - 코코
+ 로\, 코토네
+DESCRIPTION:게임: 블루 아카이브\n종류: 픽업\n시작: 2026-12-08
+  (시각 미정)\n종료: 2026-12-22 10:59\n캐릭터: 코코로\, 코토
+ 네\n상태: 공식 공지 확인\n출처: https://forum.nexon.com/bluearc
+ hive/board_view?board=1076&thread=3586314\n(한국 시간 기준)
+CATEGORIES:블루 아카이브,픽업
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://forum.nexon.com/bluearchive/board_view?board=1076&thread=358631
+ 4
+END:VEVENT
+BEGIN:VEVENT
 UID:endfield-뜻밖의 만남, 버섯 동산 대모험-p0@gacha-calander-da
  ta
 DTSTAMP:20261125T014754Z
