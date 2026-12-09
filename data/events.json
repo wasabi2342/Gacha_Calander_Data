@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T03:02:39+09:00",
+  "updatedAt": "2026-12-09T17:53:58+09:00",
   "games": [
     {
       "id": "genshin",
@@ -1030,12 +1030,12 @@
       "verified": true
     },
     {
-      "id": "hsr-4.7-p0",
+      "id": "hsr-4.7-p1",
       "gameId": "hsr",
       "type": "BANNER",
       "version": "4.7",
-      "phase": null,
-      "title": "4.7 아케론, 단항•음월, 경원 복각",
+      "phase": 1,
+      "title": "4.7 전반 복각 픽업: 아케론, 단항•음월, 경원",
       "characters": [
         {
           "name": "아케론",
@@ -1068,15 +1068,15 @@
           "isNew": false
         }
       ],
-      "startAt": "2026-12-02T12:00:00+09:00",
+      "startAt": "2026-12-02T13:00:00+09:00",
       "timeKnown": true,
-      "endAt": "2026-12-22T15:00:00+09:00",
+      "endAt": "2026-12-22T16:00:00+09:00",
       "endConfirmed": true,
       "status": "OFFICIAL",
       "note": null,
-      "sourceUrl": "https://hsr.hoyoverse.com/ko-kr/news?ann=1406#v=5dbfd0df",
-      "evidence": "12월 2일 아케론, 단항•음월, 경원 복각",
-      "updatedAt": "2026-12-04T18:26:30+09:00",
+      "sourceUrl": "https://hsr.hoyoverse.com/ko-kr/news?ann=1406#v=96d663e6",
+      "evidence": "아케론, 단항•음월, 경원 복각 픽업",
+      "updatedAt": "2026-12-09T17:53:44+09:00",
       "verified": true
     },
     {
