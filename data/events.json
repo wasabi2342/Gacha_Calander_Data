@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T17:53:58+09:00",
+  "updatedAt": "2026-12-12T18:01:01+09:00",
   "games": [
     {
       "id": "genshin",
@@ -119,41 +119,6 @@
       "sourceUrl": "https://zenless.hoyoverse.com/ko-kr/news?ann=243#v=3511ee92",
       "evidence": "3.2 버전 기간 한정 채널(하반기) 록시, 프로미아 픽업",
       "updatedAt": "2026-10-18T04:56:11+09:00",
-      "verified": true
-    },
-    {
-      "id": "bluearchive-2026-10-06-p0",
-      "gameId": "bluearchive",
-      "type": "BANNER",
-      "version": "2026-10-06",
-      "phase": null,
-      "title": "밴드 카즈사, 요시미, 나츠 특별 픽업 모집",
-      "characters": [
-        {
-          "name": "카즈사",
-          "rarity": 3,
-          "isNew": false
-        },
-        {
-          "name": "요시미",
-          "rarity": 3,
-          "isNew": false
-        },
-        {
-          "name": "나츠",
-          "rarity": 3,
-          "isNew": false
-        }
-      ],
-      "startAt": "2026-10-06T11:00:00+09:00",
-      "timeKnown": true,
-      "endAt": "2026-10-13T10:59:00+09:00",
-      "endConfirmed": true,
-      "status": "OFFICIAL",
-      "note": null,
-      "sourceUrl": "https://forum.nexon.com/bluearchive/board_view?board=1076&thread=3542434#v=edf23585",
-      "evidence": "10월 6일 밴드 카즈사 등 특별 픽업",
-      "updatedAt": "2026-10-17T17:23:28+09:00",
       "verified": true
     },
     {
@@ -999,15 +964,15 @@
           "isNew": true
         }
       ],
-      "startAt": "2026-12-02T00:00:00+09:00",
-      "timeKnown": false,
-      "endAt": "2027-01-13T07:00:00+09:00",
+      "startAt": "2026-12-02T07:00:00+09:00",
+      "timeKnown": true,
+      "endAt": "2027-01-13T06:59:00+09:00",
       "endConfirmed": true,
       "status": "OFFICIAL",
       "note": null,
-      "sourceUrl": "https://zenless.hoyoverse.com/ko-kr/news?ann=1373#v=b68b29d1",
-      "evidence": "3.4 버전 채널 변조 신규 캐릭터 추가",
-      "updatedAt": "2026-12-05T05:10:48+09:00",
+      "sourceUrl": "https://zenless.hoyoverse.com/ko-kr/news?ann=1373#v=c959077c",
+      "evidence": "3.4 버전 채널 변조 신규 캐릭터",
+      "updatedAt": "2026-12-12T18:00:54+09:00",
       "verified": true
     },
     {

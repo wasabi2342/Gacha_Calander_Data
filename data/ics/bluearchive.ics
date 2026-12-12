@@ -10,24 +10,6 @@ X-WR-TIMEZONE:Asia/Seoul
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:bluearchive-2026-10-06-p0@gacha-calander-data
-DTSTAMP:20261017T082328Z
-DTSTART;VALUE=DATE:20261006
-DTEND;VALUE=DATE:20261014
-SUMMARY:[블루 아카이브] 밴드 카즈사\, 요시미\, 나츠 특별 
- 픽업 모집 - 카즈사(복각)\, 요시미(복각)\, 나츠(복각)
-DESCRIPTION:게임: 블루 아카이브\n종류: 픽업\n시작: 2026-10-06
-  11:00\n종료: 2026-10-13 10:59\n캐릭터: 카즈사(복각)\, 요시미
- (복각)\, 나츠(복각)\n상태: 공식 공지 확인\n출처: https://f
- orum.nexon.com/bluearchive/board_view?board=1076&thread=3542434\n(한국 
- 시간 기준)
-CATEGORIES:블루 아카이브,픽업
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://forum.nexon.com/bluearchive/board_view?board=1076&thread=354243
- 4
-END:VEVENT
-BEGIN:VEVENT
 UID:bluearchive-2026-10-13-p0@gacha-calander-data
 DTSTAMP:20261017T082321Z
 DTSTART;VALUE=DATE:20261013
