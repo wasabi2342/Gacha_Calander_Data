@@ -726,5 +726,26 @@
     "source": "official",
     "seenAt": "2026-12-12T18:00:54+09:00",
     "changes": 1
+  },
+  "https://genshin.hoyoverse.com/ko/news?ann=22037#v=7d38e5a6": {
+    "game": "genshin",
+    "title": "「극야의 첫 여명」 기원: 「부활한 얼음 왕관·아나스타샤(얼음)」 확률 UP!",
+    "source": "official",
+    "seenAt": "2026-12-14T20:50:55+09:00",
+    "changes": 0
+  },
+  "https://genshin.hoyoverse.com/ko/news?ann=22038#v=3440add3": {
+    "game": "genshin",
+    "title": "「별을 섬기는 자」 기원: 「여왕의 그림자·다니카(번개)」 확률 UP!",
+    "source": "official",
+    "seenAt": "2026-12-14T20:51:02+09:00",
+    "changes": 0
+  },
+  "https://genshin.hoyoverse.com/ko/news?ann=22078#v=1422bd7d": {
+    "game": "genshin",
+    "title": "7.3 버전 업데이트 점검 예고",
+    "source": "official",
+    "seenAt": "2026-12-14T20:51:09+09:00",
+    "changes": 1
   }
 }
