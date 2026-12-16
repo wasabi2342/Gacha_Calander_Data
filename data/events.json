@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T18:16:22+09:00",
+  "updatedAt": "2026-12-16T14:27:59+09:00",
   "games": [
     {
       "id": "genshin",
@@ -1107,6 +1107,31 @@
       "sourceUrl": "https://endfield.gryphline.com/ko-kr/news?cid=0770#v=40c9f00f",
       "evidence": "붉은색의 진주 재구축 헤드헌팅#1",
       "updatedAt": "2026-11-25T10:47:54+09:00",
+      "verified": true
+    },
+    {
+      "id": "endfield-뜻밖의 만남, 버섯 동산 대모험-p2",
+      "gameId": "endfield",
+      "type": "BANNER",
+      "version": "뜻밖의 만남, 버섯 동산 대모험",
+      "phase": 2,
+      "title": "붉은색의 진주 재구축 헤드헌팅 #1",
+      "characters": [
+        {
+          "name": "로시",
+          "rarity": 6,
+          "isNew": false
+        }
+      ],
+      "startAt": "2026-12-16T13:00:00+09:00",
+      "timeKnown": true,
+      "endAt": null,
+      "endConfirmed": false,
+      "status": "OFFICIAL",
+      "note": null,
+      "sourceUrl": "https://endfield.gryphline.com/ko-kr/news?cid=3025#v=a2a425dc",
+      "evidence": "로시 재구축 헤드헌팅 12월 16일 개방",
+      "updatedAt": "2026-12-16T14:27:57+09:00",
       "verified": true
     },
     {

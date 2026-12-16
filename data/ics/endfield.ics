@@ -104,4 +104,21 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://endfield.gryphline.com/ko-kr/news?cid=0770
 END:VEVENT
+BEGIN:VEVENT
+UID:endfield-뜻밖의 만남, 버섯 동산 대모험-p2@gacha-calander-da
+ ta
+DTSTAMP:20261216T052757Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:[엔드필드] 붉은색의 진주 재구축 헤드헌팅 #1 - 로
+ 시(복각) (종료일 미정)
+DESCRIPTION:게임: 엔드필드\n종류: 픽업\n시작: 2026-12-16 13:00\
+ n종료: 아직 발표 전\n캐릭터: 로시(복각)\n상태: 공식 공
+ 지 확인\n출처: https://endfield.gryphline.com/ko-kr/news?cid=3025\n(
+ 한국 시간 기준)
+CATEGORIES:엔드필드,픽업
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://endfield.gryphline.com/ko-kr/news?cid=3025
+END:VEVENT
 END:VCALENDAR
