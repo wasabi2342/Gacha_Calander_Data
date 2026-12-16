@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T14:27:59+09:00",
+  "updatedAt": "2026-12-17T08:41:19+09:00",
   "games": [
     {
       "id": "genshin",
@@ -1053,6 +1053,46 @@
       "sourceUrl": "https://forum.nexon.com/bluearchive/board_view?board=1076&thread=3586314#v=835a4990",
       "evidence": "코코로, 코토네 픽업 모집",
       "updatedAt": "2026-12-08T03:02:36+09:00",
+      "verified": true
+    },
+    {
+      "id": "genshin-7.3-p1",
+      "gameId": "genshin",
+      "type": "BANNER",
+      "version": "7.3",
+      "phase": 1,
+      "title": "7.3 전반 기원",
+      "characters": [
+        {
+          "name": "아나스타샤",
+          "rarity": 5,
+          "isNew": true
+        },
+        {
+          "name": "알료샤",
+          "rarity": 4,
+          "isNew": true
+        },
+        {
+          "name": "레일라",
+          "rarity": 4,
+          "isNew": false
+        },
+        {
+          "name": "설탕",
+          "rarity": 4,
+          "isNew": false
+        }
+      ],
+      "startAt": "2026-12-14T00:00:00+09:00",
+      "timeKnown": false,
+      "endAt": "2027-01-05T18:59:00+09:00",
+      "endConfirmed": true,
+      "status": "OFFICIAL",
+      "note": null,
+      "sourceUrl": "https://genshin.hoyoverse.com/ko/news?ann=22037#v=413ed38c",
+      "evidence": "7.3 버전 업데이트 후 아나스타샤 기원",
+      "updatedAt": "2026-12-17T08:40:54+09:00",
       "verified": true
     },
     {

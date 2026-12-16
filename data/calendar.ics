@@ -513,6 +513,22 @@ URL:https://forum.nexon.com/bluearchive/board_view?board=1076&thread=358631
  4
 END:VEVENT
 BEGIN:VEVENT
+UID:genshin-7.3-p1@gacha-calander-data
+DTSTAMP:20261216T234054Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20270106
+SUMMARY:[원신] 7.3 전반 기원 - 아나스타샤\, 알료샤\, 레일
+ 라(복각)\, 설탕(복각)
+DESCRIPTION:게임: 원신\n종류: 픽업\n시작: 2026-12-14 (시각 미
+ 정)\n종료: 2027-01-05 18:59\n캐릭터: 아나스타샤\, 알료샤\, 
+ 레일라(복각)\, 설탕(복각)\n상태: 공식 공지 확인\n출처: 
+ https://genshin.hoyoverse.com/ko/news?ann=22037\n(한국 시간 기준)
+CATEGORIES:원신,픽업
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://genshin.hoyoverse.com/ko/news?ann=22037
+END:VEVENT
+BEGIN:VEVENT
 UID:genshin-7.3-update@gacha-calander-data
 DTSTAMP:20261214T115109Z
 DTSTART;VALUE=DATE:20261216
