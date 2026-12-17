@@ -796,5 +796,26 @@
     "source": "official",
     "seenAt": "2026-12-17T08:41:01+09:00",
     "changes": 0
+  },
+  "https://genshin.hoyoverse.com/ko/news?ann=22090#v=ee70c97a": {
+    "game": "genshin",
+    "title": "「그녀가 사랑한 세상」 7.3 버전 업데이트 안내",
+    "source": "official",
+    "seenAt": "2026-12-17T21:11:14+09:00",
+    "changes": 0
+  },
+  "https://genshin.hoyoverse.com/ko/news?ann=22037#v=06d8144f": {
+    "game": "genshin",
+    "title": "「극야의 첫 여명」 기원: 「부활한 얼음 왕관·아나스타샤(얼음)」 확률 UP!",
+    "source": "official",
+    "seenAt": "2026-12-17T21:11:27+09:00",
+    "changes": 0
+  },
+  "https://genshin.hoyoverse.com/ko/news?ann=22038#v=2b9aa10c": {
+    "game": "genshin",
+    "title": "「별을 섬기는 자」 기원: 「여왕의 그림자·다니카(번개)」 확률 UP!",
+    "source": "official",
+    "seenAt": "2026-12-17T21:11:36+09:00",
+    "changes": 0
   }
 }
