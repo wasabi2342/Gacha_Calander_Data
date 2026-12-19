@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T08:41:19+09:00",
+  "updatedAt": "2026-12-19T20:18:48+09:00",
   "games": [
     {
       "id": "genshin",
@@ -84,41 +84,6 @@
       "sourceUrl": "https://hsr.hoyoverse.com/ko-kr/news?ann=1437#v=3ccfa767",
       "evidence": "4.6 버전 업데이트 후 ~ 2026/11/11 06:00:00",
       "updatedAt": "2026-10-19T00:10:49+09:00",
-      "verified": true
-    },
-    {
-      "id": "zzz-3.2-p2",
-      "gameId": "zzz",
-      "type": "BANNER",
-      "version": "3.2",
-      "phase": 2,
-      "title": "3.2 하반기 픽업",
-      "characters": [
-        {
-          "name": "록시",
-          "rarity": 5,
-          "isNew": true
-        },
-        {
-          "name": "프로미아",
-          "rarity": 5,
-          "isNew": true
-        },
-        {
-          "name": "클라렛",
-          "rarity": 5,
-          "isNew": true
-        }
-      ],
-      "startAt": "2026-09-30T13:00:00+09:00",
-      "timeKnown": true,
-      "endAt": "2026-10-20T15:59:00+09:00",
-      "endConfirmed": true,
-      "status": "OFFICIAL",
-      "note": null,
-      "sourceUrl": "https://zenless.hoyoverse.com/ko-kr/news?ann=243#v=3511ee92",
-      "evidence": "3.2 버전 기간 한정 채널(하반기) 록시, 프로미아 픽업",
-      "updatedAt": "2026-10-18T04:56:11+09:00",
       "verified": true
     },
     {
