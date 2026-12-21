@@ -142,4 +142,24 @@ STATUS:CONFIRMED
 URL:https://forum.nexon.com/bluearchive/board_view?board=1076&thread=358631
  4
 END:VEVENT
+BEGIN:VEVENT
+UID:bluearchive-2026-12-22-p0@gacha-calander-data
+DTSTAMP:20261221T135634Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20270106
+SUMMARY:[블루 아카이브] 카스미·모에·후부키 수영복 픽업
+  - 카스미(수영복)\, 모에(수영복)(복각)\, 후부키(수영복)
+ (복각)\, 세이아(수영복)(복각)\, 하스미(수영복)(복각)
+DESCRIPTION:게임: 블루 아카이브\n종류: 픽업\n시작: 2026-12-22
+  (시각 미정)\n종료: 2027-01-05 10:59\n캐릭터: 카스미(수영복
+ )\, 모에(수영복)(복각)\, 후부키(수영복)(복각)\, 세이아(
+ 수영복)(복각)\, 하스미(수영복)(복각)\n상태: 공식 공지 
+ 확인\n출처: https://forum.nexon.com/bluearchive/board_view?board=1076&
+ thread=3598952\n(한국 시간 기준)
+CATEGORIES:블루 아카이브,픽업
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://forum.nexon.com/bluearchive/board_view?board=1076&thread=359895
+ 2
+END:VEVENT
 END:VCALENDAR

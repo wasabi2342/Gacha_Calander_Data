@@ -831,5 +831,19 @@
     "source": "official",
     "seenAt": "2026-12-21T12:26:40+09:00",
     "changes": 0
+  },
+  "https://hsr.hoyoverse.com/ko-kr/news?ann=1496#v=c9bbf180": {
+    "game": "hsr",
+    "title": "4.8 버전 업데이트 점검 예고",
+    "source": "official",
+    "seenAt": "2026-12-21T22:56:12+09:00",
+    "changes": 1
+  },
+  "https://forum.nexon.com/bluearchive/board_view?board=1076&thread=3598952#v=7806421f": {
+    "game": "bluearchive",
+    "title": "12/22(화) 업데이트 상세 안내",
+    "source": "official",
+    "seenAt": "2026-12-21T22:56:34+09:00",
+    "changes": 2
   }
 }

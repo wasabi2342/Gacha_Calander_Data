@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T12:04:03+09:00",
+  "updatedAt": "2026-12-21T22:56:36+09:00",
   "games": [
     {
       "id": "genshin",
@@ -1121,6 +1121,51 @@
       "verified": true
     },
     {
+      "id": "bluearchive-2026-12-22-p0",
+      "gameId": "bluearchive",
+      "type": "BANNER",
+      "version": "2026-12-22",
+      "phase": null,
+      "title": "카스미·모에·후부키 수영복 픽업",
+      "characters": [
+        {
+          "name": "카스미(수영복)",
+          "rarity": 3,
+          "isNew": true
+        },
+        {
+          "name": "모에(수영복)",
+          "rarity": 3,
+          "isNew": false
+        },
+        {
+          "name": "후부키(수영복)",
+          "rarity": null,
+          "isNew": false
+        },
+        {
+          "name": "세이아(수영복)",
+          "rarity": null,
+          "isNew": false
+        },
+        {
+          "name": "하스미(수영복)",
+          "rarity": null,
+          "isNew": false
+        }
+      ],
+      "startAt": "2026-12-22T00:00:00+09:00",
+      "timeKnown": false,
+      "endAt": "2027-01-05T10:59:00+09:00",
+      "endConfirmed": true,
+      "status": "OFFICIAL",
+      "note": null,
+      "sourceUrl": "https://forum.nexon.com/bluearchive/board_view?board=1076&thread=3598952#v=7806421f",
+      "evidence": "세이아, 하스미 수영복 특별 픽업",
+      "updatedAt": "2026-12-21T22:56:34+09:00",
+      "verified": true
+    },
+    {
       "id": "wuwa-4.0-update",
       "gameId": "wuwa",
       "type": "VERSION_UPDATE",
@@ -1137,6 +1182,25 @@
       "sourceUrl": "https://game.naver.com/lounge/WutheringWaves/board/detail/8585476#v=00edcad7",
       "evidence": "4.0 버전 업데이트 점검 안내",
       "updatedAt": "2026-12-15T18:16:16+09:00",
+      "verified": true
+    },
+    {
+      "id": "hsr-4.8-update",
+      "gameId": "hsr",
+      "type": "VERSION_UPDATE",
+      "version": "4.8",
+      "phase": null,
+      "title": "4.8 버전 업데이트",
+      "characters": [],
+      "startAt": "2026-12-23T07:00:00+09:00",
+      "timeKnown": true,
+      "endAt": null,
+      "endConfirmed": false,
+      "status": "OFFICIAL",
+      "note": null,
+      "sourceUrl": "https://hsr.hoyoverse.com/ko-kr/news?ann=1496#v=c9bbf180",
+      "evidence": "4.8 버전 업데이트 점검 2026-12-23 06:00(UTC+8) 시작",
+      "updatedAt": "2026-12-21T22:56:12+09:00",
       "verified": true
     }
   ]
