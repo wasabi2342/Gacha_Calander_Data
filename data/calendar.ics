@@ -568,17 +568,33 @@ URL:https://forum.nexon.com/bluearchive/board_view?board=1076&thread=359895
 END:VEVENT
 BEGIN:VEVENT
 UID:wuwa-4.0-update@gacha-calander-data
-DTSTAMP:20261215T091616Z
+DTSTAMP:20261222T053029Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:[명조] 4.0 버전 업데이트 점검
 DESCRIPTION:게임: 명조\n종류: 버전 업데이트\n시작: 2026-12-22
-  05:00\n상태: 공식 공지 확인\n출처: https://game.naver.com/loung
- e/WutheringWaves/board/detail/8585476\n(한국 시간 기준)
+  12:00\n상태: 공식 공지 확인\n출처: https://wutheringwaves.kurog
+ ames.com/kr/main/news/detail/6066\n(한국 시간 기준)
 CATEGORIES:명조,업데이트
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-URL:https://game.naver.com/lounge/WutheringWaves/board/detail/8585476
+URL:https://wutheringwaves.kurogames.com/kr/main/news/detail/6066
+END:VEVENT
+BEGIN:VEVENT
+UID:wuwa-4.0-p1@gacha-calander-data
+DTSTAMP:20261222T053029Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:[명조] 4.0 전반 픽업 - 안나 - 안나\, 루시엘 (종료일
+  미정)
+DESCRIPTION:게임: 명조\n종류: 픽업\n시작: 2026-12-22 12:00\n종
+ 료: 아직 발표 전\n캐릭터: 안나\, 루시엘\n상태: 공식 공
+ 지 확인\n출처: https://wutheringwaves.kurogames.com/kr/main/news/deta
+ il/6066\n(한국 시간 기준)
+CATEGORIES:명조,픽업
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://wutheringwaves.kurogames.com/kr/main/news/detail/6066
 END:VEVENT
 BEGIN:VEVENT
 UID:hsr-4.8-update@gacha-calander-data

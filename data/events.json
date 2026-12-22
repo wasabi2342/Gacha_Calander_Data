@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T22:56:36+09:00",
+  "updatedAt": "2026-12-22T14:30:44+09:00",
   "games": [
     {
       "id": "genshin",
@@ -1173,15 +1173,45 @@
       "phase": null,
       "title": "4.0 버전 업데이트 점검",
       "characters": [],
-      "startAt": "2026-12-22T05:00:00+09:00",
+      "startAt": "2026-12-22T12:00:00+09:00",
       "timeKnown": true,
       "endAt": "2026-12-22T12:00:00+09:00",
       "endConfirmed": true,
       "status": "OFFICIAL",
       "note": null,
-      "sourceUrl": "https://game.naver.com/lounge/WutheringWaves/board/detail/8585476#v=00edcad7",
+      "sourceUrl": "https://wutheringwaves.kurogames.com/kr/main/news/detail/6066#v=092686d5",
       "evidence": "4.0 버전 업데이트 점검 안내",
-      "updatedAt": "2026-12-15T18:16:16+09:00",
+      "updatedAt": "2026-12-22T14:30:29+09:00",
+      "verified": true
+    },
+    {
+      "id": "wuwa-4.0-p1",
+      "gameId": "wuwa",
+      "type": "BANNER",
+      "version": "4.0",
+      "phase": 1,
+      "title": "4.0 전반 픽업 - 안나",
+      "characters": [
+        {
+          "name": "안나",
+          "rarity": 5,
+          "isNew": true
+        },
+        {
+          "name": "루시엘",
+          "rarity": 5,
+          "isNew": true
+        }
+      ],
+      "startAt": "2026-12-22T12:00:00+09:00",
+      "timeKnown": true,
+      "endAt": null,
+      "endConfirmed": false,
+      "status": "OFFICIAL",
+      "note": null,
+      "sourceUrl": "https://wutheringwaves.kurogames.com/kr/main/news/detail/6066#v=092686d5",
+      "evidence": "4.0 버전 업데이트 후 루시엘 픽업 진행",
+      "updatedAt": "2026-12-22T14:30:29+09:00",
       "verified": true
     },
     {
