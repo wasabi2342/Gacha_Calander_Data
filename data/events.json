@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T14:30:44+09:00",
+  "updatedAt": "2026-12-23T13:18:05+09:00",
   "games": [
     {
       "id": "genshin",
@@ -1224,13 +1224,13 @@
       "characters": [],
       "startAt": "2026-12-23T07:00:00+09:00",
       "timeKnown": true,
-      "endAt": null,
-      "endConfirmed": false,
+      "endAt": "2027-02-01T07:00:00+09:00",
+      "endConfirmed": true,
       "status": "OFFICIAL",
       "note": null,
-      "sourceUrl": "https://hsr.hoyoverse.com/ko-kr/news?ann=1496#v=c9bbf180",
-      "evidence": "4.8 버전 업데이트 점검 2026-12-23 06:00(UTC+8) 시작",
-      "updatedAt": "2026-12-21T22:56:12+09:00",
+      "sourceUrl": "https://hsr.hoyoverse.com/ko-kr/news?ann=1498#v=8c823f7d",
+      "evidence": "4.8 버전 「필름에서 온 여행객」 업데이트",
+      "updatedAt": "2026-12-23T13:17:40+09:00",
       "verified": true
     }
   ]

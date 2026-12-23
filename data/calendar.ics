@@ -598,16 +598,16 @@ URL:https://wutheringwaves.kurogames.com/kr/main/news/detail/6066
 END:VEVENT
 BEGIN:VEVENT
 UID:hsr-4.8-update@gacha-calander-data
-DTSTAMP:20261221T135612Z
+DTSTAMP:20261223T041740Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:[스타레일] 4.8 버전 업데이트
 DESCRIPTION:게임: 스타레일\n종류: 버전 업데이트\n시작: 2026
  -12-23 07:00\n상태: 공식 공지 확인\n출처: https://hsr.hoyoverse.
- com/ko-kr/news?ann=1496\n(한국 시간 기준)
+ com/ko-kr/news?ann=1498\n(한국 시간 기준)
 CATEGORIES:스타레일,업데이트
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-URL:https://hsr.hoyoverse.com/ko-kr/news?ann=1496
+URL:https://hsr.hoyoverse.com/ko-kr/news?ann=1498
 END:VEVENT
 END:VCALENDAR

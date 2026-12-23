@@ -866,5 +866,19 @@
     "source": "official",
     "seenAt": "2026-12-22T22:17:06+09:00",
     "changes": 0
+  },
+  "https://hsr.hoyoverse.com/ko-kr/news?ann=1498#v=8c823f7d": {
+    "game": "hsr",
+    "title": "4.8 버전 「필름에서 온 여행객」 버전 업데이트 안내",
+    "source": "official",
+    "seenAt": "2026-12-23T13:17:40+09:00",
+    "changes": 1
+  },
+  "https://forum.nexon.com/bluearchive/board_view?board=1076&thread=3598952#v=65a17c9f": {
+    "game": "bluearchive",
+    "title": "(완료) 12/22(화) 업데이트 상세 안내",
+    "source": "official",
+    "seenAt": "2026-12-23T13:18:03+09:00",
+    "changes": 0
   }
 }
