@@ -10,24 +10,6 @@ X-WR-TIMEZONE:Asia/Seoul
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:bluearchive-2026-10-13-p0@gacha-calander-data
-DTSTAMP:20261017T082321Z
-DTSTART;VALUE=DATE:20261013
-DTEND;VALUE=DATE:20261028
-SUMMARY:[블루 아카이브] 키사키(수영복)\, 슌(수영복) 픽업 
- 모집 - 키사키(수영복)\, 슌(수영복)
-DESCRIPTION:게임: 블루 아카이브\n종류: 픽업\n시작: 2026-10-13
-  (시각 미정)\n종료: 2026-10-27 10:59\n캐릭터: 키사키(수영복
- )\, 슌(수영복)\n상태: 공식 공지 확인\n출처: https://forum.ne
- xon.com/bluearchive/board_view?board=1076&thread=3555107\n(한국 시간 
- 기준)
-CATEGORIES:블루 아카이브,픽업
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://forum.nexon.com/bluearchive/board_view?board=1076&thread=355510
- 7
-END:VEVENT
-BEGIN:VEVENT
 UID:bluearchive-2026-10-27-p0@gacha-calander-data
 DTSTAMP:20261026T120107Z
 DTSTART;VALUE=DATE:20261027

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:18:05+09:00",
+  "updatedAt": "2026-12-26T13:01:49+09:00",
   "games": [
     {
       "id": "genshin",
@@ -65,36 +65,6 @@
       "sourceUrl": "https://hsr.hoyoverse.com/ko-kr/news?ann=1437#v=3ccfa767",
       "evidence": "4.6 버전 업데이트 후 ~ 2026/11/11 06:00:00",
       "updatedAt": "2026-10-19T00:10:49+09:00",
-      "verified": true
-    },
-    {
-      "id": "bluearchive-2026-10-13-p0",
-      "gameId": "bluearchive",
-      "type": "BANNER",
-      "version": "2026-10-13",
-      "phase": null,
-      "title": "키사키(수영복), 슌(수영복) 픽업 모집",
-      "characters": [
-        {
-          "name": "키사키(수영복)",
-          "rarity": 3,
-          "isNew": true
-        },
-        {
-          "name": "슌(수영복)",
-          "rarity": 3,
-          "isNew": true
-        }
-      ],
-      "startAt": "2026-10-13T00:00:00+09:00",
-      "timeKnown": false,
-      "endAt": "2026-10-27T10:59:00+09:00",
-      "endConfirmed": true,
-      "status": "OFFICIAL",
-      "note": null,
-      "sourceUrl": "https://forum.nexon.com/bluearchive/board_view?board=1076&thread=3555107#v=2791c74e",
-      "evidence": "키사키(수영복), 슌(수영복) 픽업 일정",
-      "updatedAt": "2026-10-17T17:23:21+09:00",
       "verified": true
     },
     {
