@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T13:01:49+09:00",
+  "updatedAt": "2026-12-30T22:29:38+09:00",
   "games": [
     {
       "id": "genshin",
@@ -838,41 +838,6 @@
       "verified": true
     },
     {
-      "id": "zzz-3.4-p0",
-      "gameId": "zzz",
-      "type": "BANNER",
-      "version": "3.4",
-      "phase": null,
-      "title": "3.4 버전 신규 에이전트 픽업",
-      "characters": [
-        {
-          "name": "태양을 가져온 자",
-          "rarity": 5,
-          "isNew": true
-        },
-        {
-          "name": "로빈",
-          "rarity": 5,
-          "isNew": true
-        },
-        {
-          "name": "카프카",
-          "rarity": 5,
-          "isNew": true
-        }
-      ],
-      "startAt": "2026-12-02T07:00:00+09:00",
-      "timeKnown": true,
-      "endAt": "2027-01-13T06:59:00+09:00",
-      "endConfirmed": true,
-      "status": "OFFICIAL",
-      "note": null,
-      "sourceUrl": "https://zenless.hoyoverse.com/ko-kr/news?ann=1373#v=c959077c",
-      "evidence": "3.4 버전 채널 변조 신규 캐릭터",
-      "updatedAt": "2026-12-12T18:00:54+09:00",
-      "verified": true
-    },
-    {
       "id": "zzz-3.4-update",
       "gameId": "zzz",
       "type": "VERSION_UPDATE",
@@ -1201,6 +1166,46 @@
       "sourceUrl": "https://hsr.hoyoverse.com/ko-kr/news?ann=1498#v=8c823f7d",
       "evidence": "4.8 버전 「필름에서 온 여행객」 업데이트",
       "updatedAt": "2026-12-23T13:17:40+09:00",
+      "verified": true
+    },
+    {
+      "id": "zzz-3.4-p2",
+      "gameId": "zzz",
+      "type": "BANNER",
+      "version": "3.4",
+      "phase": 2,
+      "title": "3.4 하반기 픽업 - 카프카",
+      "characters": [
+        {
+          "name": "카프카",
+          "rarity": 5,
+          "isNew": true
+        },
+        {
+          "name": "앨리스",
+          "rarity": 5,
+          "isNew": true
+        },
+        {
+          "name": "태양을 가져온 자",
+          "rarity": 5,
+          "isNew": true
+        },
+        {
+          "name": "로빈",
+          "rarity": 5,
+          "isNew": true
+        }
+      ],
+      "startAt": "2027-01-01T13:00:00+09:00",
+      "timeKnown": true,
+      "endAt": "2027-01-12T15:59:00+09:00",
+      "endConfirmed": true,
+      "status": "OFFICIAL",
+      "note": null,
+      "sourceUrl": "https://zenless.hoyoverse.com/ko-kr/news?ann=280#v=05cb298e",
+      "evidence": "고결한 백리향의 맹세 앨리스 픽업",
+      "updatedAt": "2026-12-30T22:29:32+09:00",
       "verified": true
     }
   ]
