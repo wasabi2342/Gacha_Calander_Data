@@ -915,5 +915,19 @@
     "source": "official",
     "seenAt": "2026-12-30T22:29:32+09:00",
     "changes": 2
+  },
+  "https://genshin.hoyoverse.com/ko/news?ann=22047#v=bf8cd6e0": {
+    "game": "genshin",
+    "title": "「천사의 묵상곡」 기원: 「마음의 소리·니콜(불)」 확률 UP!",
+    "source": "official",
+    "seenAt": "2026-12-31T22:44:19+09:00",
+    "changes": 1
+  },
+  "https://genshin.hoyoverse.com/ko/news?ann=22046#v=d6ecb007": {
+    "game": "genshin",
+    "title": "「북풍의 승전가」 기원: 「북풍 기사·바르카(바람)」 확률 UP!",
+    "source": "official",
+    "seenAt": "2026-12-31T22:44:26+09:00",
+    "changes": 1
   }
 }

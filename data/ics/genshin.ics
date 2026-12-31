@@ -117,4 +117,20 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://genshin.hoyoverse.com/ko/news?ann=22078
 END:VEVENT
+BEGIN:VEVENT
+UID:genshin-7.3-p2@gacha-calander-data
+DTSTAMP:20261231T134426Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270127
+SUMMARY:[원신] 마음의 소리·니콜 기원 - 니콜\, 프루네\, 바
+ 르카\, 토마(복각)\, 노엘(복각)
+DESCRIPTION:게임: 원신\n종류: 픽업\n시작: 2027-01-05 19:00\n종
+ 료: 2027-01-26 15:59\n캐릭터: 니콜\, 프루네\, 바르카\, 토마(
+ 복각)\, 노엘(복각)\n상태: 공식 공지 확인\n출처: https://ge
+ nshin.hoyoverse.com/ko/news?ann=22046\n(한국 시간 기준)
+CATEGORIES:원신,픽업
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://genshin.hoyoverse.com/ko/news?ann=22046
+END:VEVENT
 END:VCALENDAR

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T22:29:38+09:00",
+  "updatedAt": "2026-12-31T22:44:43+09:00",
   "games": [
     {
       "id": "genshin",
@@ -1206,6 +1206,51 @@
       "sourceUrl": "https://zenless.hoyoverse.com/ko-kr/news?ann=280#v=05cb298e",
       "evidence": "고결한 백리향의 맹세 앨리스 픽업",
       "updatedAt": "2026-12-30T22:29:32+09:00",
+      "verified": true
+    },
+    {
+      "id": "genshin-7.3-p2",
+      "gameId": "genshin",
+      "type": "BANNER",
+      "version": "7.3",
+      "phase": 2,
+      "title": "마음의 소리·니콜 기원",
+      "characters": [
+        {
+          "name": "니콜",
+          "rarity": 5,
+          "isNew": true
+        },
+        {
+          "name": "프루네",
+          "rarity": 4,
+          "isNew": true
+        },
+        {
+          "name": "토마",
+          "rarity": 4,
+          "isNew": false
+        },
+        {
+          "name": "노엘",
+          "rarity": 4,
+          "isNew": false
+        },
+        {
+          "name": "바르카",
+          "rarity": 5,
+          "isNew": true
+        }
+      ],
+      "startAt": "2027-01-05T19:00:00+09:00",
+      "timeKnown": true,
+      "endAt": "2027-01-26T15:59:00+09:00",
+      "endConfirmed": true,
+      "status": "OFFICIAL",
+      "note": null,
+      "sourceUrl": "https://genshin.hoyoverse.com/ko/news?ann=22046#v=d6ecb007",
+      "evidence": "북풍 기사·바르카 기원 확률 UP",
+      "updatedAt": "2026-12-31T22:44:26+09:00",
       "verified": true
     }
   ]
