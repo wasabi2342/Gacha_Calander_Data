@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T22:44:43+09:00",
+  "updatedAt": "2027-01-02T13:21:46+09:00",
   "games": [
     {
       "id": "genshin",
@@ -309,51 +309,6 @@
       "sourceUrl": "https://game.naver.com/lounge/WutheringWaves/board/detail/8346030#v=e0f50916",
       "evidence": "쇄명, 루미, 단근, 치샤 튜닝 확률 UP",
       "updatedAt": "2026-10-21T19:57:17+09:00",
-      "verified": true
-    },
-    {
-      "id": "bluearchive-2026-10-27-p0",
-      "gameId": "bluearchive",
-      "type": "BANNER",
-      "version": "2026-10-27",
-      "phase": null,
-      "title": "특별 픽업 모집 (히카리, 노조미 등)",
-      "characters": [
-        {
-          "name": "히카리",
-          "rarity": 3,
-          "isNew": false
-        },
-        {
-          "name": "노조미",
-          "rarity": 3,
-          "isNew": false
-        },
-        {
-          "name": "사오리(수영복)",
-          "rarity": 3,
-          "isNew": false
-        },
-        {
-          "name": "히요리(수영복)",
-          "rarity": 3,
-          "isNew": false
-        },
-        {
-          "name": "미사키(수영복)",
-          "rarity": 3,
-          "isNew": false
-        }
-      ],
-      "startAt": "2026-10-27T00:00:00+09:00",
-      "timeKnown": false,
-      "endAt": "2026-11-03T10:59:00+09:00",
-      "endConfirmed": true,
-      "status": "OFFICIAL",
-      "note": null,
-      "sourceUrl": "https://forum.nexon.com/bluearchive/board_view?board=1076&thread=3559967#v=ab0ef99a",
-      "evidence": "미사키(수영복) 픽업 모집 일정",
-      "updatedAt": "2026-10-26T21:01:07+09:00",
       "verified": true
     },
     {
